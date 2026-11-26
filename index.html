@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08090c">
+  <title>DEATH NOTE — BY DEATHXFEAR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <section class="auth-screen" id="authScreen">
+      <div class="auth-grid"></div>
+      <div class="auth-box">
+        <div class="brand"><div class="brand-icon">DN</div><div><div class="brand-name">DEATH NOTE</div><div class="brand-owner">BY DEATHXFEAR</div></div></div>
+        <div class="kicker">PRIVATE NETWORK / ACCESS PORTAL</div>
+        <h1 id="authTitle">Enter the network.</h1>
+        <p class="muted" id="authSubtitle">Sign in to your Death Note identity.</p>
+        <form id="authForm">
+          <label id="usernameLabel">Username or email<input id="username" placeholder="deathxfear" autocomplete="username" required></label>
+          <label id="displayLabel" class="hidden">Display name<input id="displayName" placeholder="Your display name"></label>
+          <label id="emailLabel" class="hidden">Email<input id="email" type="email" placeholder="you@example.com"></label>
+          <label>Password<div class="password-wrap"><input id="password" type="password" placeholder="Password" required><button type="button" class="show-pass" id="showPass">SHOW</button></div></label>
+          <div id="authError" class="auth-error hidden"></div>
+          <button class="btn-primary" id="authSubmit">SIGN IN <span>↗</span></button>
+        </form>
+        <p class="auth-switch" id="authSwitch">New to the network? <button id="switchAuth">Create account</button></p>
+        <div class="auth-footer">LOCAL DEMO · DATA STORED ON THIS DEVICE</div>
+      </div>
+    </section>
+    <section class="workspace hidden" id="workspace">
+      <aside class="server-rail">
+        <div class="rail-brand">DN</div><div class="rail-divider"></div>
+        <div id="serverIcons" class="server-icons"></div>
+        <button class="server-add" id="addServer" title="Create server">+</button>
+        <div class="rail-bottom"><div class="rail-dot"></div></div>
+      </aside>
+      <aside class="sidebar">
+        <div class="server-header"><div><b id="serverName">Death Note HQ</b><small>COMMUNITY NETWORK</small></div><button id="serverMenu" class="plain">⌄</button></div>
+        <div class="side-search"><span>⌕</span><input id="searchInput" placeholder="Search channels & messages"></div>
+        <div class="channel-section"><div class="section-heading">CHANNELS <button id="addChannel">+</button></div><div id="channelsList"></div></div>
+        <div class="sidebar-bottom">
+          <div class="user-avatar" id="userAvatar">D</div><div class="user-info"><b id="profileName">DeathXFear</b><small id="profileHandle">@deathxfear</small></div>
+          <button class="user-tool" id="profileBtn" title="Profile">⚙</button><button class="user-tool" id="logoutBtn" title="Log out">⇥</button>
+        </div>
+      </aside>
+      <main class="chat-area">
+        <header class="chat-top"><div class="chat-channel"><span class="hash">#</span><b id="activeChannelName">general</b><span class="top-divider"></span><small id="channelDescription">The place to talk.</small></div><div class="top-actions"><button title="Search">⌕</button><button title="Members">♙</button><button title="Notifications">♧</button></div></header>
+        <div class="messages" id="messages"></div>
+        <div class="composer-area"><div class="composer"><button class="attach" title="Attach files (demo)">+</button><textarea id="messageInput" rows="1" placeholder="Message #general"></textarea><button class="emoji" title="Emoji">☺</button><button class="send" id="sendBtn" title="Send">➤</button></div><div class="composer-note">ENTER TO SEND · SHIFT + ENTER FOR NEW LINE</div></div>
+      </main>
+      <aside class="right-panel"><div class="right-title">NETWORK STATUS</div><div class="status-card"><i class="status-live"></i><div><b>LOCAL SESSION</b><small>Browser-only workspace</small></div></div><div class="right-title profile-title">YOUR PROFILE</div><div class="profile-card"><div class="profile-cover"></div><div class="profile-card-avatar" id="profileCardAvatar">D</div><h3 id="profileCardName">DeathXFear</h3><p id="profileCardTag">@deathxfear</p><div class="profile-bio" id="profileBio">Your fear has a name.</div><div class="profile-stats"><div><b id="serverCount">01</b><small>COMMUNITIES</small></div><div><b>LOCAL</b><small>ACCOUNT</small></div></div></div><div class="right-title">QUICK ACTIONS</div><div class="quick-actions"><button id="profileQuick">⚙ <span>Edit profile</span></button><button id="themeQuick">◐ <span>Toggle accent</span></button><button id="clearQuick">⌫ <span>Clear current channel</span></button></div><div class="right-footer">DEATH NOTE · LOCAL EDITION<br>BY DEATHXFEAR</div></aside>
+    </section>
+    <div class="modal-backdrop hidden" id="modalBackdrop"><div class="modal" id="modal"></div></div>
+    <div class="toast" id="toast"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
